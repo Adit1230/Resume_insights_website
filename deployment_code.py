@@ -688,11 +688,10 @@ def get_ai_suggestions(filepath):
     file = pathlib.Path(filepath)
     prompt = """This is the resume of a second or third year IIT Bombay student who is applying for internships. Give me some suggestions on how to improve this resume.
     Give me some suggestions on how I can reduce the amount of whitespaces in the resume. Check for pointers in the resume which are having too much whitespace, and give an alternate wording of the pointer which fits the width of the page better.
-    Check the font size of the text and the width of the page and calculate how many characters should be in a line to match the width of the line. Give a good estimate of both. You usually tend to underestimate the number of characters in the line.
+    Check the font size of the text and the width of the page and calculate how many characters should be in a line to match the width of the line. The page is an A4 sized sheet. Calculate according to that. Give a good estimate of both. You usually tend to underestimate the number of characters in the line.
     Then, give an alternative wording of the pointer with just less than the number of characters you calculated. If a pointer is correctly fitting the width of the page, no need to give any suggestion for it. Also make the point more impactful for the resume.
     Remember, we need less whitespace not less number of words. To do this, you can lengthen points until they reach the end of the line or shorten multi-line points such that they only reach the end of the previous line.
     Finally, for each project in the resume, give me 2 short ideas of 3 lines each on how I can follow up with the project and do some more work on the project to make it better.
-    Do not tell the user to use a two column format or change the overall details at the top. Those are part of the standard format.
     """
 
     response = client.models.generate_content(

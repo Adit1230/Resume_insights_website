@@ -4,6 +4,9 @@ import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
 import { Download, TrendingUp, Users, FileText, Sparkles, Lightbulb } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { useRef } from 'react';
+import jsPDF from 'jspdf';
+import html2canvas from 'html2canvas';
 
 interface ClassificationResult {
   field: string;
@@ -40,6 +43,40 @@ interface AnalysisResultsProps {
 }
 
 export default function AnalysisResults({ data, onStartOver, onDownload }: AnalysisResultsProps) {
+  const reportRef = useRef<HTMLDivElement>(null);
+
+  const handleDownloadReport = () => {
+    const input = reportRef.current;
+    if (!input) {
+      return;
+    }
+
+    html2canvas(input).then((canvas) => {
+      const imgData = canvas.toDataURL('image/png');
+      const pdf = new jsPDF('p', 'mm', 'a4');
+      const pdfWidth = pdf.internal.pageSize.getWidth();
+      const pdfHeight = pdf.internal.pageSize.getHeight();
+      const canvasWidth = canvas.width;
+      const canvasHeight = canvas.height;
+      const ratio = pdfWidth / canvasWidth;
+      const imgHeight = canvasHeight * ratio;
+      let heightLeft = imgHeight;
+      let position = 0;
+
+      pdf.addImage(imgData, 'PNG', 0, position, pdfWidth, imgHeight);
+      heightLeft -= pdfHeight;
+
+      while (heightLeft > 0) {
+        position -= pdfHeight;
+        pdf.addPage();
+        pdf.addImage(imgData, 'PNG', 0, position, pdfWidth, imgHeight);
+        heightLeft -= pdfHeight;
+      }
+
+      pdf.save('resume-analysis-report.pdf');
+    });
+  };
+
   const getConfidenceColor = (confidence: number) => {
     if (confidence >= 0.75) return 'text-green-500';
     if (confidence >= 0.4) return 'text-yellow-500';
@@ -53,7 +90,7 @@ export default function AnalysisResults({ data, onStartOver, onDownload }: Analy
   };
 
   return (
-    <div className="w-full max-w-6xl mx-auto space-y-6">
+    <div className="w-full max-w-6xl mx-auto space-y-6" ref={reportRef}>
       {/* Analysis Complete Header */}
       <Card className="p-6">
         <div className="text-center">
@@ -195,7 +232,7 @@ export default function AnalysisResults({ data, onStartOver, onDownload }: Analy
       <div className="flex flex-col items-center gap-4 pt-6">
         {onDownload && (
           <Button 
-            onClick={onDownload} 
+            onClick={handleDownloadReport} 
             data-testid="button-download"
           >
             <Download className="w-4 h-4 mr-2" />
