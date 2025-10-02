@@ -1,0 +1,101 @@
+,analytics-quant,Core,Finance,IT/Software,Consult,Design,FMGC,Product Management
+0,analytics,AutoCAD,Behavioral finance,Python,Problem solving,Graphic design,Brand management,Product strategy
+1,quantitative analysis,SolidWorks,Risk-adjusted returns,Java,Analytical thinking,Adobe Photoshop,Market research,Roadmap planning
+2,quant,MATLAB,ESG investing,C++,Strategic planning,Adobe Illustrator,Consumer insights,Product vision
+3,time series analysis,FEA,Working capital management,C,Stakeholder management,Adobe InDesign,Trade marketing,Market research
+4,financial modeling,CFD,Financial analysis,JavaScript,Business case development,Sketch,Shopper marketing,Competitor analysis
+5,statistics,Structural analysis,Budgeting,HTML,Financial modeling,Figma,Category management,User persona development
+6,probability,Circuit analysis,Forecasting,CSS,Market analysis,UX design,Distribution strategy,Use case mapping
+7,monte carlo simulation,PLC,Financial reporting,ReactJS,Competitive analysis,UI design,Route-to-market,Product roadmap
+8,regression analysis,PCB design,Risk management,Angular,SWOT analysis,User research,Retail activation,Feature prioritization
+9,linear regression,Thermodynamics,Investment analysis,VueJS,PESTEL analysis,Wireframing,Shopper segmentation,MoSCoW
+10,logistic regression,Fluid mechanics,Cash flow management,NodeJS,Process mapping,Prototyping,Pricing strategy,RICE scoring
+11,machine learning,Heat transfer,Tax planning,ExpressJS,Change management,Interaction design,Trade promotions,OKR setting
+12,data visualization,Control systems,Financial modeling,Spring Boot,Risk assessment,Typography,Volume forecasting,KPIs definition
+13,forecasting,Robotics,Accounting principles,Django,Performance optimization,Color theory,Demand planning,Success metrics
+14,data mining,Mechatronics,Data analysis,Flask,KPI development,Layout design,Supply chain coordination,Requirement gathering
+15,clustering,HVAC,Cost control,REST API,Organizational design,Branding,Inventory management,User stories
+16,classification,Composites,Strategic planning,GraphQL,Project management,Logo design,JIT logistics,Acceptance criteria
+17,supervised learning,Welding,Regulatory compliance,SQL,Portfolio management,Visual storytelling,Warehouse management,Product backlog
+18,unsupervised learning,CNC programming,Portfolio management,NoSQL,Scrum mastery,Infographics,Quality control,Sprint planning
+19,ARIMA,Prototype design,Variance analysis,MongoDB,Agile transformation,Icon design,Food safety standards,Release planning
+20,GARCH,Quality assurance,Financial software proficiency,PostgreSQL,Lean practices,Packaging design,HACCP compliance,Agile methodology
+21,hypothesis testing,Quality control,Debt management,MySQL,Data visualization,Motion graphics,Label design,Scrum ceremonies
+22,risk management,Six Sigma,Performance metrics,Oracle,PowerPoint,After Effects,Packaging engineering,Kanban boards
+23,portfolio optimization,Lean manufacturing,Economic analysis,Redis,Excel modeling,Premiere Pro,Dieline creation,Cross-functional teams
+24,factor models,Root cause analysis,Accounts payable,AWS,Communication skills,Video editing,Fill-rate optimization,UX collaboration
+25,covariance matrix,Stress analysis,Accounts receivable,Azure,Presentation skills,Photography,In-store merchandising,UI handover
+26,correlation,Simulation software,Audit,Google Cloud,Workshop facilitation,Photo retouching,Planogram design,Wireframe review
+27,data wrangling,Mechanisms,Balance sheet,Docker,Stakeholder interviews,3D modeling,Supplier negotiations,Prototype validation
+28,feature engineering,Materials science,Income statement,Kubernetes,Requirements gathering,Cinema 4D,Contract management,MVP definition
+29,model validation,Electronics,Cash flow statement,CI/CD,User research,Blender,Cost optimization,Beta testing
+30,variance,Analog circuits,Bookkeeping,Git,Survey design,CAD for product design,Spend analytics,Pilot launches
+31,standard deviation,Digital circuits,FASB,GitHub,Customer insights,UI animations,Promotional ROI,Product launch planning
+32,value at risk,Microcontrollers,IFRS,Bitbucket,Report writing,Responsive design,P&L management,Go-to-market strategy
+33,VaR,FPGA,GAAP,Jenkins,Proposal drafting,Web design,Market share analysis,Market segmentation
+34,expected shortfall,Embedded systems,Cost of goods sold,Terraform,Client relationship management,HTML/CSS basics,Competitive benchmarking,Value proposition
+35,mean reversion,VHDL,Cost reduction,Linux,Customer journey mapping,User flows,Retail audits,Pricing strategy
+36,black scholes,Verilog,Credit management,Shell Scripting,Value proposition,Information architecture,Field sales management,Packaging definition
+37,option pricing,Power systems,Debt service,Machine Learning,Business process reengineering,Usability testing,Key account management,Launch readiness
+38,random walk,Transmission lines,Depreciation,Deep Learning,Regulatory compliance,A/B testing,Distributor engagement,Sales enablement
+39,stationarity,Renewable energy systems,Equity analysis,TensorFlow,Change leadership,Accessibility design,Outlet expansion,Channel strategy
+40,cointegration,Hydraulics,Bond valuation,Keras,Negotiation skills,Design systems,Cold chain logistics,Consumer feedback loop
+41,kurtosis,Structural design,IPO management,Scikit-learn,Contract negotiation,Component libraries,Route planning,User interviews
+42,skewness,Construction management,Asset management,Pandas,Vendor management,Style guides,ERP systems,NPS measurement
+43,principal component analysis,Infrastructure planning,Corporate treasury,NumPy,Budgeting,Brand identity,CRM usage,Customer feedback analysis
+44,PCA,Stormwater management,Loan administration,Matplotlib,Scheduling,Print design,Trade term management,A/B testing
+45,eigenvalues,Piping systems,Inventory management,Seaborn,Resource planning,Brochure design,Scheme execution,Feature usage analytics
+46,eigenvectors,Geotechnical engineering,Financial operations,Hadoop,Pricing strategy,Poster design,POS material development,Data dashboards
+47,sharpe ratio,Surveying,Capital budgeting,Spark,Channel strategy,Ad design,Consumer promotions,Google Analytics
+48,alpha,Blueprint reading,ROI analysis,Hive,Digital strategy,Social media graphics,Sampling campaigns,Mixpanel
+49,beta,Safety engineering,Valuation models,Big Data,IT advisory,Email design,Shelf space management,Amplitude
+50,hedging,Reliability engineering,Due diligence,Data Warehousing,Technology alignment,Illustration,Brand KPIs,Cohort analysis
+51,volatility,Calibration,Derivatives trading,Business Intelligence,Risk mitigation,Creative direction,Shopper communication,Retention rate tracking
+52,liquidity analysis,Instrumentation,Financial engineering,Power BI,Due diligence,Art direction,Launch planning,Churn analysis
+53,market microstructure,Schematic capture,Mergers & acquisitions,Tableau,M&A support,Concept development,New product development,Funnel optimization
+54,order book analysis,Data modeling,Tax regulations,Data Visualization,Transformation programs,Storyboarding,Cross-functional coordination,Growth hacking
+55,backtesting,Systems integration,Hedge funds,Cloud Computing,Cost reduction initiatives,Visual hierarchy,Sensory testing,Performance metrics
+56,data cleaning,Project planning,Private equity,Serverless Architecture,Operational excellence,UX writing,Focus group moderation,Product-market fit
+57,data preprocessing,Project management,Investment banking,Microservices,Supply chain optimization,Content strategy,Concept testing,Voice of customer
+58,outlier detection,Budget estimation,Financial risk modeling,Agile,Performance dashboards,Heuristic evaluation,NPD pipelines,Feature adoption
+59,anomaly detection,Resource allocation,Alternative investments,Scrum,Reporting frameworks,Personas,Shelf life testing,Roadmap communication
+60,autocorrelation,Process optimization,Corporate finance,Kanban,Quality management,Journey mapping,Regulatory compliance,Stakeholder alignment
+61,partial autocorrelation,Manufacturing engineering,Trade finance,Software Testing,Policy design,Sketching,Label claims validation,Executive presentations
+62,Markov Chains,Industrial engineering,Equity research,Selenium,Governance frameworks,Ideation workshops,Packaging sustainability,Go/no-go decisions
+63,decision trees,Operations management,Fixed income,JMeter,Benchmarking,Brainstorming sessions,Eco-design,Risk assessment
+64,ensemble methods,Logistics systems,Liquidity management,Postman,Feasibility studies,Design thinking,Packaging sourcing,Competitive benchmarking
+65,XGBoost,Supply chain,Yield curve analysis,API testing,Scenario planning,MVP design,Manufacturing coordination,Business case writing
+66,LightGBM,Packaging engineering,Financial regulations,Mobile App Development,Decision support,Agile UX,Production planning,ROI calculation
+67,neural networks,BIM,Leverage management,Android,Competitive benchmarking,Scrum design sprints,Factory audits,Cost of delay
+68,deep learning,CAE,Real estate finance,iOS,Business transformation,Collaboration with dev teams,Quality assurance checks,CLTV
+69,LSTM,CAM,Financial planning,Flutter,Systems thinking,User testing,Costing,CAC
+70,RNN,Technical drawing,Asset liability management,React Native,Cross-functional teams,A/B test analysis,Route-to-market optimization,Unit economics
+71,data structures,Technical documentation,Financial compliance,UX/UI design,Training delivery,Analytics integration,Distributor logistics,Profit & loss oversight
+72,hashing,Technical writing,Earnings management,Figma,Facilitation tools,Adobe XD,Channel strategy,Burn-down charts
+73,SQL,Research & development,Fund accounting,Adobe XD,Case studies,Marvel App,Product lifecycle management,Burn-up charts
+74,Python,Innovation,Internal audit,Responsive Design,Market research,Zeplin,SKU rationalization,Product discovery
+75,R programming,Testing & validation,Treasury operations,Web Security,Data analysis,UXPin,GTM strategy,Customer journey mapping
+76,NumPy,Troubleshooting,Business valuation,SSL,Database queries,Principle,Consumer loyalty strategies,Opportunity sizing
+77,Pandas,Maintenance planning,Quantitative analysis,OAuth,SQL basics,InVision,CRM campaign design,Backlog grooming
+78,Matplotlib,Mechanical design,Financial derivatives,JWT,R modeling,Usability heuristics,Social media marketing,Iteration planning
+79,Seaborn,Electrical design,Option pricing,Load Balancing,Python for analytics,Cognitive load reduction,Digital promotion,Feature specification
+80,Scikit-learn,Civil engineering,Swap contracts,Proxy Servers,Tableau dashboards,Human-centered design,E-commerce commercialization,User acceptance testing
+81,TensorFlow,Chemical engineering,Forward contracts,Firewalls,Power BI,Emotional design,Online marketplace management,Pilot evaluation
+82,Keras,Environmental engineering,Financial advisory,Network Security,Alteryx,Inclusive design,Amazon vendor tools,Release retrospective
+83,Bayesian statistics,Biological engineering,Mutual funds,DevOps,Python scripting,Design sprint facilitation,Consumer analytics,Continuous improvement
+84,conjoint analysis,Energy engineering,Financial consulting,Monitoring,VBA automation,Stakeholder presentations,Shopper journey mapping,Product support coordination
+85,bootstrap sampling,Nanotechnology,Risk analytics,Prometheus,Process documentation,Wireflow creation,POS analytics,SLA definition
+86,jackknife resampling,Materials engineering,Market analysis,Grafana,Roadmap creation,Interactive prototypes,ROI modeling,Version management
+87,confidence intervals,Automation,Hedging strategies,Log Management,Implementation planning,Service design,Field reporting systems,Documentation standards
+88,maximum likelihood estimation,Robotics mapping,Wealth management,Data Analysis,Benefits tracking,Design research,Trade coverage mapping,Confluence collaboration
+89,optimization algorithms,UAV systems,Venture capital,NLP,Change readiness surveys,Quantitative UX metrics,Market trends tracking,Jira tracking
+90,gradient descent,Aerospace systems,Financial statement analysis,Computer Vision,Gap analysis,Qualitative UX interviews,Shelf price monitoring,Roadmap tools (Aha!)
+91,scenario analysis,Vehicle dynamics,P&L management,Version Control,Process improvement,Wireframe annotation,Competitor price tracking,Product analytics tools
+92,stress testing,HVAC design,CFO functions,Data Pipelines,Cost-benefit analysis,Design critique rounds,Trade uplift analysis,Vision workshops
+93,data-driven decision making,Finite element modeling,Corporate restructuring,Flutter,Stakeholder alignment,Client brief interpretation,Live stock monitoring,Design sprints
+94,business intelligence,Stress-strain analysis,Economic forecasting,React Native,Program governance,Packaging dielines,Cold chain compliance,GTM readiness checklist
+95,quantitative risk modeling,Structural mechanics,Regulatory reporting,Spring Boot,Benefits realization,Material selection,FMCG warehousing,Market launch events
+96,algorithmic trading,Circuit simulation,Portfolio theory,Node.js,Value capture,Print production knowledge,Food quality standards,Beta cohort management
+97,market prediction,Signal processing,Behavioral finance,Express.js,Industry benchmarking,Pre-press setup,Brand heritage storytelling,Feature flagging
+98,model interpretability,CAE,Capital markets,Azure DevOps,Stakeholder engagement,Portfolio curation,Sustainability reporting,Incremental delivery
+99,data storytelling,Asset integrity,Interest rate modeling,OpenCV,Business architecture,User empathy,Packaging innovation,Product lifecycle management
