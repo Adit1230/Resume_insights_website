@@ -673,10 +673,10 @@ class project_suggestions(BaseModel):
 class whitespace_suggestions(BaseModel):
     pointer : str
     alternate_wording : str
+    original_characters : int
+    new_characters : int
 
 class suggestions_format(BaseModel):
-    font_size : int
-    characters_per_line : int
     pointerwise_whitespace_suggestions : list[whitespace_suggestions]
     projects_followup : list[project_suggestions]
 
@@ -687,18 +687,17 @@ def get_ai_suggestions(filepath):
 
     file = pathlib.Path(filepath)
     prompt = """This is the resume of a second or third year IIT Bombay student who is applying for internships. Give me some suggestions on how to improve this resume.
-    Give me some suggestions on how I can reduce the amount of whitespaces in the resume. Check for pointers in the resume which are having too much whitespace, and give an alternate wording of the pointer which fits the width of the page better.
-    Check the font size of the text and the width of the page and calculate how many characters should be in a line to match the width of the line. The page is an A4 sized sheet. Calculate according to that. Give a good estimate of both. You usually tend to underestimate the number of characters in the line.
-    Then, give an alternative wording of the pointer with just less than the number of characters you calculated. If a pointer is correctly fitting the width of the page, no need to give any suggestion for it. Also make the point more impactful for the resume.
-    Remember, we need less whitespace not less number of words. To do this, you can lengthen points until they reach the end of the line or shorten multi-line points such that they only reach the end of the previous line.
+    Give me some suggestions on how I can reduce the amount of whitespaces in the resume. Check for pointers in the resume which are having too much whitespace, and give an alternate wording of the pointer which fits the width of the page better. One line has 95 characters. ONLY REWORD POINTS WHICH HAVE LESS THAN 80 OR MORE THAN 110 CHARACTERS. DO NOT TRY TO GIVE A WHITESPACE SUGGESTION OF ANY POINT WITH 80 TO 110 CHARACTERS.
+    Some pointers are 2 line points. Those points MUST HAVE A LENGTH OF 190 CHARACTERS. THE POINT SHOULD BE BETWEEN 175 AND 205 CHARACTERS LONG.
+    Give an alternative wording of the pointer with around 90 characters. YOUR POINT MUST NOT BE OVER 100 OR LESS THAN 85 CHARACTERS LONG. If a pointer is correctly fitting the width of the page, no need to give any suggestion for it. Also make the point more impactful for the resume.
     Finally, for each project in the resume, give me 2 short ideas of 3 lines each on how I can follow up with the project and do some more work on the project to make it better.
     """
-
+    
     response = client.models.generate_content(
         model = "gemini-2.5-flash-lite",
         contents = [genai.types.Part.from_bytes(data = file.read_bytes(), mime_type = 'application/pdf'), prompt],
         config = genai.types.GenerateContentConfig( 
-            thinking_config = genai.types.ThinkingConfig(thinking_budget=0),
+            thinking_config = genai.types.ThinkingConfig(thinking_budget=1024),
             response_mime_type = "application/json",
             response_schema = suggestions_format
         ),
@@ -715,11 +714,11 @@ def run_model(file_path, model_path = "SVC_model_col_final.pkl"):
     results = classify_resumes(resume_data, model_path, k = 3)
     ai_suggestions = get_ai_suggestions(file_path)
     ai_suggestions = json.loads(ai_suggestions.text)
-    
+
     output = ai_suggestions
     for i in range(1, 4):
-    	output["Top " + str(i) + " Classification"] = resume_data.at[0, "Field" + str(i)]
-  
+        output["Top " + str(i) + " Classification"] = resume_data.at[0, "Field" + str(i)]
+
     return output
 
 
