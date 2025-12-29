@@ -106,7 +106,7 @@ export default function Home({ onHomeClick }: HomeProps) {
     formData.append('resume', selectedFile);
 
     try {
-      const response = await fetch('/api/analyze', {
+      const response = await fetch('/api/predict', {
         method: 'POST',
         body: formData,
       });
